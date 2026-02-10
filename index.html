@@ -1,0 +1,441 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Regla-Compás 2 en 1</title>
+    <meta
+      name="description"
+      content="Herramienta escolar 2 en 1: regla + compás sin punta. Prototipo funcional impreso en 3D. Innovación educativa."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body class="page">
+    <!-- Header / Nav -->
+    <header class="header">
+      <div class="container header__inner">
+        <a class="brand header__brand" href="#top" aria-label="Ir al inicio">
+          <span class="brand__text">Regla-Compás</span>
+          <span class="brand__accent">2 en 1</span>
+        </a>
+
+        <!-- Mobile nav toggle (CSS-only) -->
+        <input class="nav__toggle" type="checkbox" id="nav-toggle" />
+        <label class="nav__burger" for="nav-toggle" aria-label="Abrir menú">
+          <span class="nav__burger-line"></span>
+          <span class="nav__burger-line"></span>
+          <span class="nav__burger-line"></span>
+        </label>
+
+        <nav class="nav header__nav" aria-label="Navegación principal">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="#que-es">¿Qué es?</a></li>
+            <li class="nav__item"><a class="nav__link" href="#beneficios">Beneficios</a></li>
+            <li class="nav__item"><a class="nav__link" href="#prototipo">Prototipo</a></li>
+            <li class="nav__item"><a class="nav__link" href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main" id="top">
+      <!-- HERO -->
+      <section class="hero" aria-label="Sección principal">
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <h1 class="hero__title">
+              Regla + Compás<br />
+              <span class="hero__title-accent">Todo en Uno</span>
+            </h1>
+
+            <p class="hero__subtitle">
+              La herramienta innovadora 2 en 1 que combina regla y compás sin punta.
+              Diseñada para estudiantes que buscan seguridad, simplicidad y precisión.
+            </p>
+
+            <div class="hero__actions">
+              <a class="button button--primary" href="#que-es">Conoce más <span aria-hidden="true">→</span></a>
+              <a class="button button--ghost" href="#contacto">Pedir información</a>
+            </div>
+          </div>
+
+          <div class="hero__media" aria-label="Placeholder de imagen del producto">
+            <div class="media-card media-card--gradient">
+              <div class="media-card__svg" aria-hidden="true">
+                <img src="./assets/modelo.png" alt="">
+                
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROBLEMA -->
+      <section class="section section--spaced" id="que-es">
+        <div class="container section__header">
+          <h2 class="section__title">El Problema del Compás Tradicional</h2>
+          <p class="section__lead">
+            Los compases convencionales presentan desafíos significativos para estudiantes,
+            especialmente en las etapas iniciales del aprendizaje geométrico.
+          </p>
+        </div>
+
+        <div class="container cards cards--3">
+          <article class="card card--soft">
+            <div class="card__icon card__icon--danger" aria-hidden="true">⚠️</div>
+            <h3 class="card__title">Peligroso</h3>
+            <p class="card__text">La punta metálica del compás tradicional puede causar accidentes.</p>
+          </article>
+
+          <article class="card card--soft">
+            <div class="card__icon card__icon--target" aria-hidden="true">🎯</div>
+            <h3 class="card__title">Difícil de usar</h3>
+            <p class="card__text">
+              A muchos estudiantes les cuesta mantener el centro y controlar el trazo.
+            </p>
+          </article>
+
+          <article class="card card--soft">
+            <div class="card__icon card__icon--sad" aria-hidden="true">☹️</div>
+            <h3 class="card__title">Frustrante</h3>
+            <p class="card__text">
+              Los círculos se mueven o quedan imperfectos, generando frustración.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- SOLUCIÓN -->
+      <section class="section section--tint" id="beneficios">
+        <div class="container section__header">
+          <span class="pill">La Solución</span>
+          <h2 class="section__title">Regla-Compás: 2 en 1</h2>
+          <p class="section__lead">
+            Una herramienta innovadora que combina las funciones de regla y compás
+            en un solo instrumento seguro y fácil de usar.
+          </p>
+        </div>
+
+        <div class="container split">
+          <div class="split__media">
+            <div class="media-card media-card--mint">
+              <div class="media-card__svg" aria-hidden="true">
+                <img src="./assets/modelo.png" alt="">
+              </div>
+            </div>
+          </div>
+
+          <div class="split__content">
+            <ul class="feature-list">
+              <li class="feature-list__item">
+                <span class="feature-list__icon feature-list__icon--safe" aria-hidden="true">🛡️</span>
+                <div class="feature-list__body">
+                  <p class="feature-list__title">Seguro</p>
+                  <p class="feature-list__text">Sin puntas peligrosas.</p>
+                </div>
+              </li>
+
+              <li class="feature-list__item">
+                <span class="feature-list__icon feature-list__icon--simple" aria-hidden="true">⚡</span>
+                <div class="feature-list__body">
+                  <p class="feature-list__title">Simple</p>
+                  <p class="feature-list__text">Fácil de usar para todos.</p>
+                </div>
+              </li>
+
+              <li class="feature-list__item">
+                <span class="feature-list__icon feature-list__icon--effective" aria-hidden="true">✅</span>
+                <div class="feature-list__body">
+                  <p class="feature-list__title">Efectivo</p>
+                  <p class="feature-list__text">Círculos más precisos con menos esfuerzo.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="container panel">
+          <div class="panel__grid">
+            <div class="panel__content">
+              <h3 class="panel__title">Todo lo que necesitas en una sola herramienta</h3>
+              <p class="panel__text">
+                Combina medición y trazado de círculos sin comprometer seguridad ni precisión.
+                Ideal para el salón de clases y el hogar.
+              </p>
+              <ul class="checklist">
+                <li class="checklist__item">Sin piezas pequeñas que se pierdan</li>
+                <li class="checklist__item">Materiales duraderos y ligeros</li>
+                <li class="checklist__item">Diseño cómodo para manos pequeñas</li>
+              </ul>
+            </div>
+
+            <div class="panel__media" aria-label="Placeholder de círculos">
+              <div class="media-card media-card--white">
+                <div class="media-card__svg" aria-hidden="true">
+                  <svg viewBox="0 0 420 260" role="img" aria-label="Placeholder círculos">
+                    <rect x="0" y="0" width="420" height="260" rx="18" fill="#ffffff"/>
+                    <circle cx="210" cy="130" r="110" fill="none" stroke="#0000FF" stroke-width="6" opacity="0.7"/>
+                    <circle cx="210" cy="130" r="86" fill="none" stroke="#0000FF" stroke-width="6" opacity="0.7"/>
+                    <circle cx="210" cy="130" r="62" fill="none" stroke="#0000FF" stroke-width="6" opacity="0.7"/>
+                    <circle cx="210" cy="130" r="38" fill="none" stroke="#0000FF" stroke-width="6" opacity="0.7"/>
+                    <circle cx="210" cy="130" r="14" fill="none" stroke="#0000FF" stroke-width="6" opacity="0.7"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CÓMO FUNCIONA -->
+      <section class="section" id="como-funciona">
+        <div class="container section__header">
+          <h2 class="section__title">¿Cómo funciona?</h2>
+          <p class="section__lead">
+            Trazar círculos perfectos nunca había sido tan fácil. Solo tres pasos simples.
+          </p>
+        </div>
+
+        <div class="container steps steps--3">
+          <article class="step-card">
+            <div class="step-card__head">
+              <span class="step-card__icon step-card__icon--blue" aria-hidden="true">🖐️</span>
+              <span class="step-card__badge step-card__badge--blue">1</span>
+            </div>
+            <h3 class="step-card__title">Coloca el centro</h3>
+            <p class="step-card__text">
+              Posiciona el lápiz central en el punto donde quieres trazar el círculo.
+            </p>
+            <div class="step-card__media">
+              <img class="step-card__media--image" src="assets/uno.jpeg" alt="">
+            </div>
+          </article>
+
+          <article class="step-card">
+            <div class="step-card__head">
+              <span class="step-card__icon step-card__icon--green" aria-hidden="true">⭕</span>
+              <span class="step-card__badge step-card__badge--green">2</span>
+            </div>
+            <h3 class="step-card__title">Ajusta el radio</h3>
+            <p class="step-card__text">
+              Selecciona el tamaño deseado usando los orificios alineados con la medida.
+            </p>
+            <div class="step-card__media">
+              <img class="step-card__media--image" src="assets/dos.jpeg" alt="">
+            </div>
+          </article>
+
+          <article class="step-card">
+            <div class="step-card__head">
+              <span class="step-card__icon step-card__icon--purple" aria-hidden="true">✅</span>
+              <span class="step-card__badge step-card__badge--purple">3</span>
+            </div>
+            <h3 class="step-card__title">Traza el círculo</h3>
+            <p class="step-card__text">
+              Gira suavemente manteniendo el lápiz en el orificio seleccionado.
+            </p>
+            <div class="step-card__media">
+              <img class="step-card__media--image" src="assets/tres.jpeg" alt="">
+            </div>
+          </article>
+        </div>
+
+      </section>
+
+      <!-- PARA QUIÉN ES -->
+      <section class="section section--spaced" id="para-quien">
+        <div class="container section__header">
+          <h2 class="section__title">¿Para quién es?</h2>
+          <p class="section__lead">Diseñado pensando en quienes forman parte del proceso educativo.</p>
+        </div>
+
+        <div class="container cards cards--4">
+          <article class="card card--flat">
+            <div class="card__icon card__icon--blue" aria-hidden="true">🎓</div>
+            <h3 class="card__title">Estudiantes</h3>
+            <p class="card__text">Desde primaria hasta secundaria. Geometría más simple y segura.</p>
+          </article>
+
+          <article class="card card--flat">
+            <div class="card__icon card__icon--green" aria-hidden="true">🏫</div>
+            <h3 class="card__title">Escuelas</h3>
+            <p class="card__text">Material didáctico innovador que mejora la experiencia en el aula.</p>
+          </article>
+
+          <article class="card card--flat">
+            <div class="card__icon card__icon--purple" aria-hidden="true">🏪</div>
+            <h3 class="card__title">Papelerías</h3>
+            <p class="card__text">Producto diferenciador para ofrecer una alternativa moderna y segura.</p>
+          </article>
+
+          <article class="card card--flat">
+            <div class="card__icon card__icon--orange" aria-hidden="true">👨‍👩‍👧‍👦</div>
+            <h3 class="card__title">Padres</h3>
+            <p class="card__text">Tranquilidad y confianza: menos riesgo y más facilidad para tareas.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- PROTOTIPO -->
+      <section class="section section--tint" id="prototipo">
+        <div class="container stats">
+          <div class="stat">
+            <div class="stat__value stat__value--blue">100%</div>
+            <div class="stat__label">Seguro para niños</div>
+          </div>
+          <div class="stat">
+            <div class="stat__value stat__value--green">2 en 1</div>
+            <div class="stat__label">Herramientas combinadas</div>
+          </div>
+          <div class="stat">
+            <div class="stat__value stat__value--purple">∞</div>
+            <div class="stat__label">Posibilidades creativas</div>
+          </div>
+        </div>
+
+        <div class="container section__header">
+          <span class="pill pill--purple">Prototipo Funcional</span>
+          <h2 class="section__title">De la idea a la realidad</h2>
+          <p class="section__lead">
+            Hemos creado un prototipo funcional impreso en 3D que demuestra la viabilidad
+            y efectividad del concepto.
+          </p>
+        </div>
+
+        <div class="container split split--reverse">
+          <div class="split__media">
+            <div class="media-card media-card--lavender">
+              <div class="media-card__placeholder">
+                <img src="assets/cura.jpeg" alt="">
+                <!--
+                <div class="placeholder">
+                  <div class="placeholder__icon" aria-hidden="true">⬡</div>
+                  <div class="placeholder__title">Imagen del prototipo 3D</div>
+                  <div class="placeholder__sub">Vista del producto funcional</div>
+                </div>-->
+
+              </div>
+            </div>
+          </div>
+
+          <div class="split__content">
+            <ul class="bullet-list">
+              <li class="bullet-list__item">
+                <span class="bullet-list__icon bullet-list__icon--blue" aria-hidden="true">💡</span>
+                <div class="bullet-list__body">
+                  <p class="bullet-list__title">Validación del concepto</p>
+                  <p class="bullet-list__text">
+                    El prototipo impreso en 3D permite probar y ajustar el diseño con usuarios reales.
+                  </p>
+                </div>
+              </li>
+
+              <li class="bullet-list__item">
+                <span class="bullet-list__icon bullet-list__icon--green" aria-hidden="true">🧱</span>
+                <div class="bullet-list__body">
+                  <p class="bullet-list__title">Material duradero</p>
+                  <p class="bullet-list__text">
+                    Fabricado en PLA de alta calidad, demostrando resistencia y ligereza.
+                  </p>
+                </div>
+              </li>
+
+              <li class="bullet-list__item">
+                <span class="bullet-list__icon bullet-list__icon--purple" aria-hidden="true">🚀</span>
+                <div class="bullet-list__body">
+                  <p class="bullet-list__title">Listo para la siguiente fase</p>
+                  <p class="bullet-list__text">
+                    Con retroalimentación positiva, el proyecto avanza hacia producción y distribución.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="container spec">
+          
+          <h3 class="spec__title">Especificaciones del prototipo</h3>
+          <div class="spec__grid">
+            <div class="spec__item">
+              <div class="spec__icon" aria-hidden="true">📏</div>
+              <div class="spec__meta">
+                <div class="spec__value">20 cm</div>
+                <div class="spec__label">Longitud total</div>
+              </div>
+            </div>
+            <div class="spec__item">
+              <div class="spec__icon" aria-hidden="true">⭕</div>
+              <div class="spec__meta">
+                <div class="spec__value">1–10 cm</div>
+                <div class="spec__label">Rango de radios</div>
+              </div>
+            </div>
+            <div class="spec__item">
+              <div class="spec__icon" aria-hidden="true">🪶</div>
+              <div class="spec__meta">
+                <div class="spec__value">Ligero</div>
+                <div class="spec__label">Fácil de transportar</div>
+              </div>
+            </div>
+            <div class="spec__item">
+              <div class="spec__icon" aria-hidden="true">♻️</div>
+              <div class="spec__meta">
+                <div class="spec__value">PLA</div>
+                <div class="spec__label">Material ecológico</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA FINAL -->
+      <section class="cta" id="contacto">
+        <div class="container cta__inner">
+          <h2 class="cta__title">¿Listo para innovar en tu aula?</h2>
+          <p class="cta__text">
+            Únete a la revolución de herramientas educativas seguras e innovadoras.
+            Contáctanos para más información sobre disponibilidad y pedidos.
+          </p>
+
+          <div class="cta__actions">
+            <a class="button button--light" href="mailto:contacto@regla-compas.com">
+              <span class="button__icon" aria-hidden="true">✉️</span>
+              Contactar
+            </a>
+            <a class="button button--outline" href="#prototipo">
+              Ver más detalles <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <ul class="cta__checks">
+            <li class="cta__check">✓ Producto innovador</li>
+            <li class="cta__check">✓ 100% seguro</li>
+            <li class="cta__check">✓ Probado con estudiantes</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" aria-label="Pie de página">
+      <div class="container footer__top">
+        <h3 class="footer__brand">Regla-Compás <span class="footer__accent">2 en 1</span></h3>
+        <p class="footer__tagline">Proyecto emprendedor de innovación educativa</p>
+
+        <div class="social footer__social" aria-label="Redes sociales">
+          <a class="social__link" href="#" aria-label="Instagram">⌁</a>
+          <a class="social__link" href="#" aria-label="TikTok">⌁</a>
+          <a class="social__link" href="#" aria-label="Facebook">⌁</a>
+          <a class="social__link" href="#" aria-label="WhatsApp">⌁</a>
+        </div>
+      </div>
+
+      <div class="container footer__bottom">
+        <p class="footer__copy">© 2026 Regla-Compás 2 en 1. Innovando en educación con seguridad y simplicidad.</p>
+      </div>
+    </footer>
+  </body>
+</html>
